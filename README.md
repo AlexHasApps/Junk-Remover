@@ -1,2 +1,2 @@
 # Junk-Remover
-Free space
+Free space. This app only works on Android 5-10
